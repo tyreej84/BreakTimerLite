@@ -1,6 +1,6 @@
 -- Core.lua
 -- Break Timer Lite
--- v1.4.8
+-- v1.4.9
 -- No proactive chat spam (only explicit !break status replies when allowed)
 --
 -- Fixes:
@@ -20,7 +20,7 @@
 
 local ADDON, ns = ...
 local PREFIX = "BreakTimerLite"
-local ADDON_VERSION = "1.4.8"
+local ADDON_VERSION = "1.4.9"
 local BossModSync = ns.BossModSync
 local dbRepairedOnLoad = false
 
